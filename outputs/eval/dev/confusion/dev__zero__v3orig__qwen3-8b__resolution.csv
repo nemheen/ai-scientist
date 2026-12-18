@@ -1,0 +1,4 @@
+,pred:partial,pred:resolved,pred:unresolved
+gold:partial,6,2,0
+gold:resolved,4,6,0
+gold:unresolved,1,0,1

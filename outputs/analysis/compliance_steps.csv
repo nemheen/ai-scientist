@@ -1,0 +1,8 @@
+,team
+greeting: brand,0.0
+greeting: own name,0.027
+greeting: offer to help,0.003
+hold not thanked (per hold),0.187
+closing: 'anything else?',0.107
+closing: 'contact us again',0.306
+closing: farewell,0.03

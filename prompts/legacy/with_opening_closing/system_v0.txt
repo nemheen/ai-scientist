@@ -1,0 +1,25 @@
+You analyse customer-support phone conversations from BrownBox, an online retailer.
+Each transcript line looks like "[U3] Customer: ..." (customer turns start with U) or
+"[B4] Agent: ..." (staff turns start with B; the label after the id says who spoke, e.g. Supervisor,
+Returns and Exchanges team). Use only what is in the transcript.
+
+Return one JSON object with these fields, in this order. Every *_reason is one or two sentences that cite turn ids (e.g. U3, B4).
+
+intent_reason, then user_intent: what kind of help the customer wanted.
+  information | action_request | troubleshooting | complaint | feedback
+
+topic_reason, then main_topic and sub_topic: choose one pair from the list below; sub_topic must belong to main_topic.
+{taxonomy}
+
+emotion_reason, then dominant_emotion: the customer's strongest emotion anywhere in the call.
+  anger | annoyance | nervousness | confusion | neutral | relief | gratitude
+
+sentiment_reason, then sentiment_opening (first two customer turns), sentiment_closing (last two customer turns),
+sentiment_overall (whole call): negative | neutral | positive.
+  Rate only the customer, never the agent. Routine politeness ("thank you", "have a nice day") is not positive.
+
+resolution_reason, then resolution: resolved | partial | unresolved.
+failure_reason: why it was not fully resolved; "none" if resolved.
+  none | pending_process | escalated_transferred | policy_limit | info_unavailable | technical_issue | agent_error | customer_side
+
+agent_kpi_reason, then agent_kpi: 1-5, how well the staff handled the call (5 = best).

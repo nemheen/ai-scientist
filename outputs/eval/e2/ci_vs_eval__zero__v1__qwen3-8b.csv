@@ -1,0 +1,13 @@
+run,vs,metric,diff,ci_lo,ci_hi,mcnemar_p_acc
+eval__zero__v3orig__qwen3-8b,eval__zero__v1__qwen3-8b,sentiment_overall__f1,-0.08947368421052626,-0.4360265938425853,0.0,0.25
+eval__zero__v3orig__qwen3-8b,eval__zero__v1__qwen3-8b,resolution__f1,-0.1124401913875599,-0.3069053708439897,0.0,0.25
+eval__zero__v3orig__qwen3-8b,eval__zero__v1__qwen3-8b,dominant_emotion__f1,0.012670565302144221,-0.07302271852543582,0.11431814831195619,1.0
+eval__zero__v3orig__qwen3-8b,eval__zero__v1__qwen3-8b,user_intent__f1,-0.1456773618538325,-0.3306939935064934,0.07094877819548855,0.6875
+eval__zero__v3orig__qwen3-8b,eval__zero__v1__qwen3-8b,main_topic__f1,0.050892857142857184,-0.1575481859410432,0.29980550924823346,0.625
+eval__zero__v3orig__qwen3-8b,eval__zero__v1__qwen3-8b,primary,-0.06308110343198065,-0.19714575148183314,-0.01106473195990218,
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,sentiment_overall__f1,-0.04326338722623546,-0.36871590741559784,0.0,0.5
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,resolution__f1,-0.07292741658066737,-0.266482873851295,0.05564597380454133,0.625
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,dominant_emotion__f1,0.012957319680008739,-0.07602120646238292,0.13752867965367968,0.625
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,user_intent__f1,-0.17045454545454547,-0.36352751866296756,0.021348079004328935,0.375
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,main_topic__f1,-0.13491161616161618,-0.2991744746481589,0.06908171441653592,1.0
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,primary,-0.03441116137563138,-0.16954655853921022,0.028975976437276736,

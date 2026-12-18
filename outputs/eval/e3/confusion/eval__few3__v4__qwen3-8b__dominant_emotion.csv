@@ -1,0 +1,6 @@
+,pred:anger,pred:annoyance,pred:confusion,pred:nervousness,pred:neutral
+gold:anger,1,2,0,0,0
+gold:annoyance,2,4,0,0,1
+gold:confusion,0,0,0,0,3
+gold:nervousness,0,0,0,0,1
+gold:neutral,0,1,0,0,5

@@ -1,0 +1,15 @@
+{
+  "run_name": "eval__zero__v4__mistral-7b",
+  "model": "mistral:7b",
+  "mode": "zero",
+  "shots": 0,
+  "prompt_version": "v4",
+  "prompt_hash": "c955370a20",
+  "think": false,
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 10240,
+  "split": "eval",
+  "fewshot_ids": [],
+  "started": "2026-12-16T20:16:22"
+}

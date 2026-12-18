@@ -1,0 +1,15 @@
+{
+  "run_name": "eval__zero__v3__qwen3-8b",
+  "model": "qwen3:8b",
+  "mode": "zero",
+  "shots": 0,
+  "prompt_version": "v3",
+  "prompt_hash": "6b28ba5bac",
+  "think": false,
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 10240,
+  "split": "eval",
+  "fewshot_ids": [],
+  "started": "2026-12-16T19:42:48"
+}

@@ -1,0 +1,9 @@
+,pred:account_access,pred:billing_pricing,pred:delivery,pred:orders,pred:other,pred:product_support,pred:refunds,pred:returns_exchanges
+gold:account_access,2,0,0,0,0,0,0,0
+gold:billing_pricing,0,0,0,0,0,0,2,0
+gold:delivery,0,0,2,2,0,0,0,0
+gold:orders,0,0,0,0,0,0,0,0
+gold:other,0,0,0,0,0,1,0,0
+gold:product_support,0,0,0,0,0,3,0,2
+gold:refunds,0,0,0,0,0,0,1,0
+gold:returns_exchanges,0,0,0,0,0,1,0,4

@@ -1,0 +1,7 @@
+run,vs,metric,diff,ci_lo,ci_hi,mcnemar_p_acc
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,sentiment_overall__f1,-0.09836601307189546,-0.22861019362267093,0.0,0.25
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,resolution__f1,-0.12290209790209783,-0.34045431438897866,0.0,0.25
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,dominant_emotion__f1,0.012670565302144221,-0.07302271852543582,0.11431814831195619,1.0
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,user_intent__f1,-0.16050420168067225,-0.3534429112554112,0.052176814731162514,0.6875
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,main_topic__f1,0.050892857142857184,-0.1575481859410432,0.29980550924823346,0.625
+eval__zero__v3__qwen3-8b,eval__zero__v1__qwen3-8b,primary,-0.06953251522394965,-0.15531269856973975,-0.01280449441862478,

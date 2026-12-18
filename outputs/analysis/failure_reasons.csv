@@ -1,0 +1,9 @@
+failure_reason,n,share
+escalated_transferred,197,0.55
+pending_process,69,0.193
+policy_limit,44,0.123
+info_unavailable,35,0.098
+technical_issue,8,0.022
+customer_side,3,0.008
+none,1,0.003
+agent_error,1,0.003

@@ -1,0 +1,7 @@
+run,vs,metric,diff,ci_lo,ci_hi,mcnemar_p_acc
+dev__zero__v3__qwen3-8b,dev__zero__v1__qwen3-8b,sentiment_overall__f1,0.0866233766233766,0.0,0.46153846153846156,0.25
+dev__zero__v3__qwen3-8b,dev__zero__v1__qwen3-8b,resolution__f1,-0.03567251461988308,-0.14680158730158732,0.0,1.0
+dev__zero__v3__qwen3-8b,dev__zero__v1__qwen3-8b,dominant_emotion__f1,0.10023134759976862,-0.02675639466312838,0.33562517404622655,0.625
+dev__zero__v3__qwen3-8b,dev__zero__v1__qwen3-8b,user_intent__f1,0.10320512820512828,-0.11213463619713618,0.3475513089851325,1.0
+dev__zero__v3__qwen3-8b,dev__zero__v1__qwen3-8b,main_topic__f1,0.0799835085549373,-0.09523809523809523,0.4010204081632651,0.625
+dev__zero__v3__qwen3-8b,dev__zero__v1__qwen3-8b,primary,0.050394069867753966,-0.017235566920445283,0.22999062538083612,

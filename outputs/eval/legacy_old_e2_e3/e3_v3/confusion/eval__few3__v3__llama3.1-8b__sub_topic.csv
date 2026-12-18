@@ -1,0 +1,14 @@
+,pred:account_status,pred:defect_not_working,pred:delivery_delay,pred:delivery_options_cost,pred:exchange_replacement,pred:extra_charge,pred:failed_delivery,pred:installation_setup,pred:invoice,pred:refund_status,pred:return_request,pred:service_complaint,pred:warranty_claim
+gold:account_status,2,0,0,0,0,0,0,0,0,0,0,0,0
+gold:defect_not_working,0,1,0,0,0,0,0,0,0,0,1,0,0
+gold:delivery_delay,0,0,2,0,0,0,0,0,0,0,0,0,0
+gold:delivery_options_cost,0,0,0,2,0,0,0,0,0,0,0,0,0
+gold:exchange_replacement,0,1,0,0,1,0,0,0,0,0,1,0,0
+gold:extra_charge,0,0,0,0,0,1,0,0,0,0,0,0,0
+gold:failed_delivery,0,0,0,0,0,0,0,0,0,0,0,0,0
+gold:installation_setup,0,0,0,0,0,0,0,1,0,0,0,0,0
+gold:invoice,0,0,0,0,0,0,0,0,1,0,0,0,0
+gold:refund_status,0,0,0,0,0,0,0,0,0,1,0,0,0
+gold:return_request,0,0,0,0,0,0,0,0,0,0,2,0,0
+gold:service_complaint,0,0,0,0,0,0,1,0,0,0,0,0,0
+gold:warranty_claim,0,1,0,0,0,0,0,0,0,0,0,0,1

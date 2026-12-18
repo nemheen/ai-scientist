@@ -1,0 +1,5 @@
+,pred:2,pred:3,pred:4,pred:5
+gold:2,0,0,0,1
+gold:3,0,0,3,3
+gold:4,0,0,2,7
+gold:5,0,0,0,4

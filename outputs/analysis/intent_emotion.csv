@@ -1,0 +1,6 @@
+user_intent,negative,neutral,positive,All
+action_request,35,188,11,234
+complaint,260,132,17,409
+information,4,237,22,263
+troubleshooting,11,70,10,91
+All,310,627,60,997

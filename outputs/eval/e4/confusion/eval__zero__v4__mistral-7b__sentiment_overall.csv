@@ -1,0 +1,4 @@
+,pred:negative,pred:neutral,pred:positive
+gold:negative,8,1,0
+gold:neutral,1,9,1
+gold:positive,0,0,0

@@ -1,0 +1,13 @@
+cluster,calls,top_terms,llm_main_topic,purity,llm_top_subtopic,negative
+4,135,"trying, delivery, available, website, purchase, order",delivery,0.348,delivery/delivery_options_cost,0.348
+10,132,"return, want return, want, received, like return, like",returns_exchanges,0.811,returns_exchanges/return_request,0.288
+6,123,"received, haven, haven received, calling, order, delivered",delivery,0.626,delivery/delivery_delay,0.683
+7,116,"warranty, website, noticed, purchased, card, warranty card",website_app,0.379,billing_pricing/price_discrepancy,0.086
+11,85,"order, placed, placed order, cancel, hi sarah, sarah",orders,0.541,orders/order_status,0.224
+3,84,"purchased, recently purchased, recently, want, website, know",product_support,0.345,product_support/warranty_claim,0.143
+0,72,"need, hi need, need help, change, help, need change",account_access,0.333,account_access/update_details,0.25
+1,71,"having, having trouble, trouble, installing, trouble installing, account",account_access,0.563,account_access/login_verification,0.197
+9,53,"recent, recent order, recent purchase, issue recent, purchase, issue",delivery,0.34,billing_pricing/extra_charge,0.585
+2,52,"inquire, calling, calling inquire, refund, returned, status",refunds,0.423,refunds/refund_status,0.538
+5,52,"mobile, mobile number, number, number email, email, email address",account_access,0.885,account_access/login_verification,0.115
+8,22,"loyalty, question, hi question, question loyalty, program, loyalty program",loyalty_rewards,0.727,loyalty_rewards/points_redemption,0.136

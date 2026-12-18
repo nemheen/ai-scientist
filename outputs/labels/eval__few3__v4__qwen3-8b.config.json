@@ -1,0 +1,19 @@
+{
+  "run_name": "eval__few3__v4__qwen3-8b",
+  "model": "qwen3:8b",
+  "mode": "few",
+  "shots": 3,
+  "prompt_version": "v4",
+  "prompt_hash": "c955370a20",
+  "think": false,
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 10240,
+  "split": "eval",
+  "fewshot_ids": [
+    456,
+    341,
+    121
+  ],
+  "started": "2026-12-16T20:10:34"
+}

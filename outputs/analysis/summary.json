@@ -1,0 +1,91 @@
+{
+  "n_calls": 997,
+  "sentiment": {
+    "negative": 0.311,
+    "neutral": 0.629,
+    "positive": 0.06
+  },
+  "emotion": {
+    "neutral": 0.61,
+    "annoyance": 0.282,
+    "gratitude": 0.057,
+    "anger": 0.029,
+    "confusion": 0.013,
+    "nervousness": 0.006,
+    "relief": 0.003
+  },
+  "resolution": {
+    "resolved": 0.641,
+    "partial": 0.286,
+    "unresolved": 0.073
+  },
+  "intent": {
+    "complaint": 0.41,
+    "information": 0.264,
+    "action_request": 0.235,
+    "troubleshooting": 0.091
+  },
+  "main_topic": {
+    "returns_exchanges": 0.207,
+    "delivery": 0.184,
+    "account_access": 0.141,
+    "product_support": 0.112,
+    "orders": 0.098,
+    "billing_pricing": 0.087,
+    "website_app": 0.066,
+    "refunds": 0.054,
+    "pre_sales": 0.029,
+    "loyalty_rewards": 0.02,
+    "other": 0.001
+  },
+  "top_subtopics": {
+    "returns_exchanges / return_request": 113,
+    "delivery / delivery_delay": 88,
+    "account_access / login_verification": 70,
+    "delivery / delivery_options_cost": 63,
+    "orders / order_status": 46,
+    "product_support / defect_not_working": 45,
+    "refunds / refund_status": 43,
+    "returns_exchanges / return_policy": 41,
+    "returns_exchanges / exchange_replacement": 34,
+    "product_support / warranty_claim": 33
+  },
+  "failure_reasons": {
+    "escalated_transferred": 197,
+    "pending_process": 69,
+    "policy_limit": 44,
+    "info_unavailable": 35,
+    "technical_issue": 8,
+    "customer_side": 3,
+    "none": 1,
+    "agent_error": 1
+  },
+  "cqs_mean": 64.4,
+  "cqs_median": 80.0,
+  "compliance_mean": 95.8,
+  "fcr": 0.615,
+  "handoff": 0.235,
+  "staff_handoff_in_call": 0.063,
+  "agent_kpi_mean": 4.61,
+  "flagged_rows": 0.074,
+  "identified_agent": 0.915,
+  "team": {
+    "resolution": 0.641,
+    "fcr": 0.615,
+    "negative": 0.311,
+    "agent_kpi": 4.607,
+    "cqs": 64.373,
+    "compliance": 95.848,
+    "hold_unthanked": 0.187,
+    "no_close_invite": 0.306,
+    "no_close_more": 0.107,
+    "agent_score": 77.746
+  },
+  "topic_discovery": {
+    "k": 12,
+    "nmi": 0.344,
+    "ari": 0.226,
+    "weighted_purity": 0.517,
+    "llm_other_share": 0.001
+  }
+}

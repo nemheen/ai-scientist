@@ -1,0 +1,14 @@
+,pred:delivery_delay,pred:delivery_options_cost,pred:exchange_replacement,pred:failed_delivery,pred:how_to_purchase,pred:login_verification,pred:order_cancel,pred:order_status,pred:refund_amount,pred:return_pickup,pred:return_policy,pred:return_request,pred:warranty_claim
+gold:delivery_delay,3,0,0,0,0,0,0,0,0,0,0,0,0
+gold:delivery_options_cost,0,0,0,0,0,0,0,0,0,0,0,0,0
+gold:exchange_replacement,0,0,0,0,0,0,0,0,0,0,0,1,0
+gold:failed_delivery,1,0,0,0,0,0,0,0,0,0,0,0,0
+gold:how_to_purchase,0,0,0,0,2,0,0,0,0,0,0,0,0
+gold:login_verification,0,0,0,0,0,3,0,0,0,0,0,0,0
+gold:order_cancel,0,0,0,0,0,0,1,0,0,0,0,0,0
+gold:order_status,0,1,0,0,0,0,0,1,0,0,0,0,0
+gold:refund_amount,0,0,0,0,0,0,0,0,0,0,1,0,0
+gold:return_pickup,0,0,0,0,0,0,0,0,0,0,0,1,0
+gold:return_policy,0,0,0,0,0,0,0,0,0,0,0,0,0
+gold:return_request,0,0,0,0,0,0,0,0,0,0,1,2,0
+gold:warranty_claim,0,0,0,0,0,0,0,0,0,0,0,0,2
